@@ -17,6 +17,6 @@ Use the date displayed by the publisher in Korean local time when it differs fro
 Op-ed Pieces appears below Interviews and Coverages and is also sorted newest first. Use signed commentary or contributions to policy magazines, not press quotes or research papers. Use the publisher's table of contents for the April 2019 entry.
 Keep Home’s media and op-ed headings close to the first entry, with more space above the heading than below it.
 The owner excluded 부산연구원 보도자료, 글로벌뉴스통신, 경기대뉴스, and 월드장애인사랑뉴스 from the media archive.
-The specific 2021-11-26 시민일보 article on 지방교육재정교부금 was removed at the owner's request.
+At the owner's request, omit the specific 2021-11-26 시민일보 article on 지방교육재정교부금, the 2026-08-06 문화일보 article on 전남광주시 재정·권한, and the 2022-12-04 뉴시스 article (파이낸셜뉴스) on the 수원 자치분권토론회.
 The owner approved adding the 2023 세계일보 interview coverage and the 2024 연합뉴스 conference coverage to Home, not to Op-ed Pieces.
 The owner chose the public GitHub repository profguclass/intro-website. The Pages workflow is manual. The static output works from a repository subpath and includes directory entries for direct page visits.
