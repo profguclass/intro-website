@@ -1,6 +1,6 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 
-const pages = { home: "Home", research: "Research", websites: "Websites", "short-bio": "Short Bio", search: "Search" };
+const pages = { home: "Home", education: "Education", research: "Research", websites: "Websites", "short-bio": "Short Bio", search: "Search" };
 const source = await readFile("dist/index.html", "utf8");
 const meta = '<meta name="site-root" content="./" />';
 await writeFile("dist/index.html", source.replace("</head>", `  ${meta}\n  </head>`));
