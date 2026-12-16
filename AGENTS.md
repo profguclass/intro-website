@@ -2,6 +2,8 @@
 
 This is a bilingual copy of Prof. Gyun Cheol Gu’s public Google Sites academic website. The source is https://sites.google.com/asu.edu/gcgu.
 Home introduces Prof. Gu and lists interviews and op-eds; the former Greetings links were removed at the owner's request. Research contains fields, publications, and presentations. Websites lists resources. Short Bio covers education, experience, associations, committees, and contact details.
+The owner chose a split Home introduction with bilingual text and a Ghibli-inspired illustration based on the supplied office portrait. It stacks on narrow screens; other pages keep the desk banner.
+Home has a bilingual Announcements section directly above Interviews and Coverages. No announcements have been supplied yet.
 Education sits next to Home and groups the owner's public GitHub Pages economics learning apps by subject, with links to the live apps and their repositories. The curated list excludes Music Practice at the owner's request.
 Search covers the copied material. There are no saved visitor records. Publications and documents remain links to their original destinations.
 Research lists dated entries newest first within each category, with undated working papers in their original order. Keep domestic conference material in Local Conferences and preserve earlier citations and links when updating.
@@ -13,6 +15,7 @@ The copied text and links are in the individual fragments under src/archive; the
 Home's media archive is sorted newest to oldest by publication date. Keep publisher links, mark institutional press releases, and prefer one source for duplicate coverage.
 Use the date displayed by the publisher in Korean local time when it differs from a UTC timestamp. The supplied 한국경제 link ending in 2021120847791 was not added because its title and date could not be verified.
 Op-ed Pieces appears below Interviews and Coverages and is also sorted newest first. Use signed commentary or contributions to policy magazines, not press quotes or research papers. Use the publisher's table of contents for the April 2019 entry.
+Keep Home’s media and op-ed headings close to the first entry, with more space above the heading than below it.
 The owner excluded 부산연구원 보도자료, 글로벌뉴스통신, 경기대뉴스, and 월드장애인사랑뉴스 from the media archive.
 The specific 2021-11-26 시민일보 article on 지방교육재정교부금 was removed at the owner's request.
 The owner approved adding the 2023 세계일보 interview coverage and the 2024 연합뉴스 conference coverage to Home, not to Op-ed Pieces.
