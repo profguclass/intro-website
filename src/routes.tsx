@@ -14,6 +14,7 @@ export const routes: RouteObject[] = [
     children: [
       { index: true, element: <Home /> },
       { path: "home", element: <Home /> },
+      { path: "education", element: <ArchivePage name="education" /> },
       { path: "research", element: <ArchivePage name="research" /> },
       { path: "websites", element: <ArchivePage name="websites" /> },
       { path: "short-bio", element: <ArchivePage name="short-bio" /> },

@@ -53,9 +53,27 @@
 .archive-row li { padding-block: .12rem; }
 .archive-row li p { margin: 0; }
 .archive-row .citation { font-style: italic; }
+.bio-contact { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem 1.5rem; }
+.bio-contact > div { border-block-start: 1px solid #ddd; padding-block-start: .7rem; }
+.bio-contact dt { font-weight: 700; }
+.bio-contact dt span { margin-inline-start: .4rem; font-size: .875em; color: #555; }
+.bio-contact dd { margin: 0; }
+.archive-row .bio-contact p { margin-block: .35rem 0; }
+.bio-contact a { color: #255ac4; }
+.bio-contact-address { grid-column: 1 / -1; }
+.archive-row .bio-contact-address p + p { margin-block-start: .85rem; }
+@media (max-width: 420px) {
+  .bio-contact { grid-template-columns: minmax(0, 1fr); }
+}
 .archive-home .archive-row:nth-child(even) { padding-block-start: 38px; }
-.archive-home .archive-row:nth-child(2) p { margin-block: 0 12px; }
-.archive-home .archive-row:nth-child(2) p:last-child { margin-top: 35px; }
+.education-intro p { max-width: 65ch; }
+.education-intro h2 span, .education-group h2 span { display: block; font-size: .68em; color: #555; margin-block-start: .3rem; }
+.education-group h2 { color: var(--site-heading); }
+.education-group .education-apps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.3rem 2.5rem; list-style: none; padding: 0; margin-block-start: 1rem; }
+.education-apps li { border-block-start: 1px solid #ddd; padding-block-start: .8rem; }
+.education-apps h3 { font-size: 1.1rem; }
+.education-apps li p { margin-block: .35rem .55rem; max-width: 52ch; }
+.education-apps li > a { display: inline-flex; align-items: center; min-height: 32px; color: #255ac4; }
 .archive-search { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 5px 10px; max-width: 760px; margin: 0 auto; padding: 18px 24px; }
 .archive-search label { grid-column: 1/-1; font-weight: 700; }
 .archive-search input { color: #222; border: 1px solid #526370; border-radius: 4px; min-width: 0; padding: 0 12px; }
@@ -78,4 +96,5 @@
   .archive-columns, .section-opening.archive-columns, .section-opening.archive-matrix { grid-template-columns: minmax(0,1fr); }
   .archive-matrix > :first-child { grid-row: auto; }
   .archive-row { padding-block: 22px 10px; }
+  .education-group .education-apps { grid-template-columns: minmax(0, 1fr); }
 }
