@@ -30,12 +30,14 @@
 .search-toggle:hover { background: rgb(0 0 0 / 15%); }
 .desk-banner { min-height: 284px; padding: 32px 24px; color: white; background: linear-gradient(rgb(31 31 31 / 50%), rgb(31 31 31 / 50%)), #4b4137 url('/desk-header.jpg') center top -56px / cover no-repeat; display: grid; place-items: center; }
 .desk-banner h1 { font: 700 clamp(2.6rem, 6vw, 4.7rem)/1.15 var(--site-display); }
-.desk-banner.profile { grid-template-columns: 1fr 1fr; align-content: center; align-items: start; column-gap: 46px; }
-.profile-name { justify-self: end; text-align: right; font-weight: 700; }
-.profile-name h1 { font: 700 30px/1.35 var(--font-body); }
-.profile-name p { font-size: clamp(1.4rem, 2.4vw, 2rem); margin-top: 12px; }
-.profile-affiliation { justify-self: start; display: grid; gap: .72rem; }
-.profile-affiliation [lang="ko"] { font-size: 21px; font-weight: 700; }
+.home-profile { background: #eef5f7; color: #172d40; border-block-end: 1px solid #cbdbe2; }
+.home-profile-inner { width: min(calc(100% - 48px), 1138px); margin-inline: auto; padding-block: clamp(28px, 4vw, 54px); display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: center; gap: clamp(22px, 6vw, 88px); }
+.home-profile-copy h1 { font-size: clamp(1.85rem, 3.9vw, 3.65rem); font-weight: 700; text-wrap: pretty; }
+.home-profile-copy h1 span { display: block; margin-block-end: .4em; font-size: .65em; color: #175879; }
+.home-profile-affiliation { margin-block-start: 1.15rem; padding-inline-start: .9rem; border-inline-start: 2px solid #6297ad; color: #344b5e; }
+.home-profile-affiliation [lang="ko"] { margin-block-end: .3rem; font-size: 1.1rem; font-weight: 700; }
+.home-profile-affiliation a { color: #075879; }
+.home-profile-portrait { display: block; width: 100%; max-width: 440px; height: auto; justify-self: end; border: 1px solid #9dafb9; }
 .archive-content { width: min(calc(100% - 48px), 1138px); margin-inline: auto; padding-block: 1px 60px; }
 .archive-row { padding-block: 30px 21px; scroll-margin-top: 1rem; }
 .archive-columns { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px 36px; }
@@ -52,6 +54,9 @@
 .archive-row ol { list-style: decimal; padding-inline-start: 24px; }
 .archive-row li { padding-block: .12rem; }
 .archive-row li p { margin: 0; }
+.home-announcements { border-block-end: 1px solid #cbdbe2; }
+.home-announcements h2 span { color: #175879; font-size: .68em; margin-inline-start: .45em; }
+.home-announcements p { color: #344b5e; margin-block: .3rem 0; }
 .archive-row .citation { font-style: italic; }
 .bio-contact { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem 1.5rem; }
 .bio-contact > div { border-block-start: 1px solid #ddd; padding-block-start: .7rem; }
@@ -65,7 +70,9 @@
 @media (max-width: 420px) {
   .bio-contact { grid-template-columns: minmax(0, 1fr); }
 }
-.archive-home .archive-row:nth-child(even) { padding-block-start: 38px; }
+.archive-home > .archive-row { padding-block: 0 .25rem; }
+.archive-home > .archive-row:has(h2) { padding-block: 1.5rem .5rem; }
+.archive-home > .archive-row h2 { margin-block-end: 0; }
 .education-intro p { max-width: 65ch; }
 .education-intro h2 span, .education-group h2 span { display: block; font-size: .68em; color: #555; margin-block-start: .3rem; }
 .education-group h2 { color: var(--site-heading); }
@@ -90,11 +97,14 @@
   .academic-header nav a { min-height: 44px; }
   .academic-header nav a[aria-current="page"] { box-shadow: inset 0 -4px white; }
   .desk-banner { min-height: 200px; background-position: center; }
-  .desk-banner.profile { grid-template-columns: minmax(0,1fr); gap: 16px; }
-  .profile-name, .profile-affiliation { text-align: left; justify-self: start; }
+  .home-profile-inner { width: calc(100% - 36px); }
   .archive-content { width: calc(100% - 36px); }
   .archive-columns, .section-opening.archive-columns, .section-opening.archive-matrix { grid-template-columns: minmax(0,1fr); }
   .archive-matrix > :first-child { grid-row: auto; }
   .archive-row { padding-block: 22px 10px; }
   .education-group .education-apps { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 580px) {
+  .home-profile-inner { grid-template-columns: minmax(0, 1fr); }
+  .home-profile-portrait { justify-self: start; }
 }
