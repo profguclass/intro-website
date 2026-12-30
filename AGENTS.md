@@ -4,7 +4,7 @@ This is a bilingual copy of Prof. Gyun Cheol Gu’s public Google Sites academic
 Home introduces Prof. Gu and lists interviews and op-eds; the former Greetings links were removed at the owner's request. Research contains fields, publications, and presentations. Websites lists resources. Short Bio covers education, experience, associations, committees, and contact details.
 The owner chose a split Home introduction with bilingual text and a Ghibli-inspired illustration based on the supplied office portrait. It stacks on narrow screens; other pages keep the desk banner.
 Home has a bilingual Announcements section directly above Interviews and Coverages. No announcements have been supplied yet.
-Education sits next to Home and groups the owner's public GitHub Pages economics learning apps by subject, with links to the live apps and their repositories. The curated list excludes Music Practice at the owner's request.
+Class sits next to Home and groups the owner's public GitHub Pages economics learning apps by subject, with links to the live apps and their repositories. It keeps the former Education page address so existing links still work. The curated list excludes Music Practice at the owner's request.
 Search covers the copied material. There are no saved visitor records. Publications and documents remain links to their original destinations.
 Research lists dated entries newest first within each category, with undated working papers in their original order. Keep domestic conference material in Local Conferences and preserve earlier citations and links when updating.
 The Research citation for “Is AI Becoming More Human?” is plain text at the owner's request.
