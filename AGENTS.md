@@ -6,7 +6,7 @@ The owner chose a split Home introduction with bilingual text and a Ghibli-inspi
 Home has a bilingual Announcements section directly above Interviews and Coverages. No announcements have been supplied yet.
 Teaching sits next to Home and groups the owner's public GitHub Pages economics learning apps by subject. App titles open their live apps in new tabs; the owner removed the GitHub source links. It keeps the former Education and Class page address so existing links still work. The curated list excludes Music Practice at the owner's request.
 Search covers the copied material. There are no saved visitor records. Publications and documents remain links to their original destinations.
-Research shows Fields, Conference Presentation, then Publications. It lists dated entries newest first within each category, with undated working papers in their original order. Keep domestic conference material in Local Conferences and preserve earlier citations and links when updating.
+Research shows Fields (including the Working Papers subsection), Conference Presentation, then Publications. It lists dated entries newest first within each category, with undated working papers in their original order. Keep domestic conference material in Local Conferences and preserve earlier citations and links when updating.
 The Research citation for “Is AI Becoming More Human?” is plain text at the owner's request.
 Short Bio lists the current Kyonggi University position as Associate Professor (부교수), matching Home.
 Short Bio's Referee list includes Cambridge Journal of Economics and GRI 연구논총, linked to their journal pages.
