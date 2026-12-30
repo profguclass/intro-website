@@ -15,7 +15,7 @@ The copied text and links are in the individual fragments under src/archive; the
 Home's media archive is sorted newest to oldest by publication date. Keep publisher links, mark institutional press releases, and prefer one source for duplicate coverage.
 Use the date displayed by the publisher in Korean local time when it differs from a UTC timestamp. The supplied 한국경제 link ending in 2021120847791 was not added because its title and date could not be verified.
 Op-ed Pieces appears below Interviews and Coverages and is also sorted newest first. Use signed commentary or contributions to policy magazines, not press quotes or research papers. Use the publisher's table of contents for the April 2019 entry.
-The November 2024 새교육 op-ed links to the article; the January 2023 and July 2022 지방세포럼 op-eds link to the publisher's issue pages.
+The November 2024 새교육 op-ed links to the article; the September 2024, January 2023, and July 2022 지방세포럼 op-eds link to the publisher's issue pages.
 Keep Home’s media and op-ed headings close to the first entry, with more space above the heading than below it.
 The owner excluded 부산연구원 보도자료, 글로벌뉴스통신, 경기대뉴스, and 월드장애인사랑뉴스 from the media archive.
 At the owner's request, omit the specific 2021-11-26 시민일보 article on 지방교육재정교부금, the 2026-08-06 문화일보 article on 전남광주시 재정·권한, and the 2022-12-04 뉴시스 article (파이낸셜뉴스) on the 수원 자치분권토론회.
